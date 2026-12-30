@@ -1,0 +1,57 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {},
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [
+      "Collar"
+    ],
+    "pinned_symbol_libs": [
+      "Collar"
+    ]
+  },
+  "meta": {
+    "filename": "collar-rev-a.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [],
+    "meta": {
+      "version": 0
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [
+    [
+      "c7af3e5e-50dc-5a27-a12d-2030e5e7572e",
+      "Root"
+    ],
+    [
+      "3d8176ff-d9bd-5b6c-a044-078aa8b5d0b2",
+      "MCU and clock"
+    ],
+    [
+      "f465ad44-c173-5e9d-8ec8-b56b863e131f",
+      "GNSS receiver"
+    ],
+    [
+      "5b067e74-f121-51c0-ae20-0ed29a22e8f5",
+      "LoRa radio"
+    ],
+    [
+      "1688610a-4b2b-50fa-a655-dd8ffd973bea",
+      "Power and sensing"
+    ]
+  ],
+  "text_variables": {}
+}
